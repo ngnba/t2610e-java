@@ -117,5 +117,25 @@ public class MainDec102026 {
         System.out.println("");//ngat dong
         //end Triangle
 
+        //start general shapes
+        List<Shape> shapeList = new ArrayList<>();
+        shapeList.add(new Square(5));
+        shapeList.add(new Rectangle(3, 5));
+        shapeList.add(new Circle(3));
+        shapeList.add(new Triangle(3, 4, 5));
+
+        System.out.println("= Tinh dien tich cac hinh =");
+
+        for (int i = 0; i<shapeList.size(); i++){
+            System.out.println("Dien tich hinh "+ (i+1) +" " + shapeList.get(i).getShapeName() + " la: " +shapeList.get(i).calculateArea());
+        }
+
+        System.out.println("= Tinh chu vi cac hinh =");
+
+        for (int i = 0; i<shapeList.size(); i++){
+            System.out.println("Chu vi hinh "+ (i+1) +" " + shapeList.get(i).getShapeName() + " la: " +shapeList.get(i).calculatePerimeter());
+        }
+        //end general shapes
+
 }
 }
