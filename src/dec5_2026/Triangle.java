@@ -32,7 +32,7 @@ public class Triangle extends Shape implements ITriangle {
         validatePositive(sideC, "Canh C");
 
         if (sideA + sideB <= sideC || sideA + sideC <= sideB || sideB + sideC <= sideA) {
-            throw new IllegalArgumentException("Tong hai canh bat ky phai lon hon canh con laui.");
+            throw new IllegalArgumentException("Tong hai canh bat ky phai lon hon canh con lai.");
         }
 
         this.sideA = sideA;
@@ -47,7 +47,7 @@ public class Triangle extends Shape implements ITriangle {
 
     @Override
     public double calculateArea() {
-        // Công thức Heron
+        // Cong thuc Heron
         double semiPerimeter = calculatePerimeter() / 2.0;
         return Math.sqrt(
             semiPerimeter
